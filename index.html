@@ -4,143 +4,387 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Nicole Potgieter — Motion Graphics &amp; Graphic Designer</title>
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="robots" content="noindex, nofollow">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;600&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- ===== TOP BANNER ===== -->
-<header class="hero" id="top">
-  <video class="bg" id="bgv" autoplay muted loop playsinline aria-hidden="true">
-    <source src="videos/reel-loop.mp4" type="video/mp4">
-  </video>
-  <div class="shade"></div>
-
-  <nav class="wrap">
-    <a href="#top">N. Potgieter</a>
-    <div><a href="#work">My work</a><a href="#contact">Contact</a></div>
-  </nav>
-
-  <div class="wrap hero-text">
-    <p class="role">Motion Graphics &amp; Graphic Designer</p>
-    <h1>Nicole <b>Potgieter</b></h1>
-    <!-- Check this is the right video ID for your full showreel -->
-    <button class="btn" type="button" data-video="y2fcf1N5UcU">▶ Watch full showreel</button>
+<!-- ===== TOP NAV BAR ===== -->
+<header class="top" id="top">
+  <div class="top-in">
+    <a class="brand" href="#top">Nicole <b>Potgieter</b></a>
+    <button class="menu" id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+<nav class="links" id="links">
+  <a class="nl" href="#work" id="navWork">Selected Work</a>
+  <a class="nl" href="#about">About</a>
+  <a class="cta" href="#contact">Contact</a>
+</nav>
   </div>
 </header>
+
+<!-- ===== INTRO ===== -->
+<section class="intro">
+  <div class="stage">
+
+    <div class="intro-card">
+      <div class="name-block">
+        <h1>Nicole <b>Potgieter</b></h1>
+        <p class="role">Motion Graphics &amp; Graphic Designer</p>
+      </div>
+      <p class="lead">With 8+ years' experience across e-learning, advertising, branding and digital content.</p>
+      <p class="about">My primary skillset is motion design, which extends to graphic design. I work across the full production pipeline, from concept and storyboarding through to final execution.</p>
+      <a class="link" href="#work">See my work 
+      <svg width="12" height="14" viewBox="0 0 12 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 1v11M1.5 8 6 12.5 10.5 8"/></svg>
+      </a>
+    </div>
+
+    <div class="stage-video">
+      <video id="bgv" autoplay muted loop playsinline aria-label="Showreel preview">
+        <source src="videos/reel-loop.mp4" type="video/mp4">
+      </video>
+      <button class="btn play" data-video="y2fcf1N5UcU">▶ Watch full showreel</button>
+    </div>
+
+    <a class="scroll-cue" href="#work" aria-label="Scroll to my work">Scroll<span></span></a>
+
+  </div>
+</section>
 
 <main class="wrap">
 
   <!-- ===== WORK GRID ===== -->
   <section id="work">
-    <h2>Selected Work</h2>
+  <div class="work-head">
+  <h2>Selected Work</h2>
+  <div class="tabs">
+    <button class="tab on" data-f="all">All</button>
+    <button class="tab" data-f="motion">Motion Design</button>
+    <button class="tab" data-f="edit">Video Editing</button>
+    <button class="tab" data-f="web">Website Design</button>
+  </div>
+</div>
 
     <div class="grid">
       <!--
-        HOW TO EDIT A CARD
-        - the iframe src ends in /embed/VIDEO_ID — swap in your video's ID
-        - h3 and p = title and short description
-        To add a project: copy a whole card block below and paste it under this one.
+        EDIT A TILE
+        data-t     = tabs it appears under: motion, edit, web (space separated)
+        data-cover = YouTube video ID used for the cover image
+        data-yt    = YouTube video ID that plays when clicked
+        The small label under the title (inside .cap) should match the tabs in data-t.
       -->
 
-      <div class="item">
-        <div class="embed">
-          <iframe src="https://www.youtube.com/embed/tzElKRwIivs" title="Safeguard Marketing Demo" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-        </div>
-        <div class="meta">
-          <h3>Safeguard Marketing Demo</h3>
-          <p>Marketing demo for Powerfleet's Safeguard product, turning a supplied script into a visual story with stock footage, AI voiceover and motion graphics.</p>
-          <p><strong>Role:</strong> Creative Execution · Motion Design · Video Editing · Compositing</p>
+      <div  class="tile wide" data-t="motion edit" data-cover="OKr41A-o-mw"  role="button" tabindex="0">
+        <div class="cap"><h3>Everest Wealth</h3><span>Motion Design · Video Editing</span></div>
+        <div class="ov">
+          <p>A youtube video exploring Australias' new capital gains rules change and how to get your portfolio ready before 2027.</p>
+          <p class="time">Production time: 5 working day</p>
+          <span class="go">Click to open ▶</span>
         </div>
       </div>
 
-      <div class="item">
-        <div class="embed">
-          <iframe src="https://www.youtube.com/embed/rGMcW7On_HI" title="AfMA Road Safety Teaser" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-        </div>
-        <div class="meta">
-          <h3>AfMA Road Safety Teaser</h3>
-          <p>A serious teaser for Powerfleet's AfMA event booth, highlighting five dangerous driving behaviours. Designed for continuous playback on a display.</p>
-          <p><strong>Role:</strong> Motion Design · Video Editing</p>
+      <div class="tile tall" data-t="motion edit" data-cover="VypfpkTjM04" data-case="case-rvk" role="button" tabindex="0">
+        <div class="cap"><h3>Reykjavík Marathon</h3><span>Branding · Motion Design · Video Editing · Landing Page</span></div>
+        <div class="ov">
+          <p>Self-initiated brand identity creation for a fictional Reykjavík marathon, including brand research, logo creation, type pairing and colour palette. Adaptation of that brand identity into a hype video and landing page design.</p>
+          <p class="time">Production time: 5 working day</p>
+          <span class="go">Click to open ▶</span>
         </div>
       </div>
 
-      <div class="item">
-        <div class="embed">
-          <iframe src="https://www.youtube.com/embed/lZkaIKeRqYs" title="Driver Introduction Video" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-        </div>
-        <div class="meta">
-          <h3>Driver Introduction Video</h3>
-          <p>A friendly 2D animated explainer introducing drivers to Powerfleet's telematics and easing privacy concerns.</p>
-          <p><strong>Role:</strong> Motion Design · Video Editing · Visual Storytelling</p>
+
+      <div class="tile" data-t="motion edit" data-cover="tzElKRwIivs" data-yt="tzElKRwIivs" role="button" tabindex="0">
+        <div class="cap"><h3>Safeguard Marketing Demo</h3><span>Motion Design · Video Editing</span></div>
+        <div class="ov">
+          <p>Marketing demo for Powerfleet's Safeguard product, using stock footage, AI voiceover and motion graphics to bring a supplied script to life.</p>
+          <p class="time">Production time: 2 working days</p>
+          <span class="go">Click to play ▶</span>
         </div>
       </div>
 
-      <div class="item">
-        <div class="embed">
-          <iframe src="https://www.youtube.com/embed/DshuTSsHz3Y" title="MiX Telematics Solutions" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-        </div>
-        <div class="meta">
-          <h3>MiX Telematics Solutions</h3>
-          <p>A text-driven motion design video created for MiX Telematics Solutions, communicating the product and its key messaging.</p>
-          <p><strong>Role:</strong> Motion Design · Video Editing · Kinetic Typography · Visual Storytelling</p>
+      <div class="tile" data-t="motion edit" data-cover="rGMcW7On_HI" data-yt="rGMcW7On_HI" role="button" tabindex="0">
+        <div class="cap"><h3>AfMA Road Safety Teaser</h3><span>Motion Design · Video Editing</span></div>
+        <div class="ov">
+          <p>Teaser for Powerfleet's AfMA event booth, highlighting five dangerous driving behaviours. Designed for continuous playback on a display.</p>
+          <p class="time">Production time: 3 working days</p>
+          <span class="go">Click to play ▶</span>
         </div>
       </div>
 
-      <div class="item">
-        <div class="embed">
-          <iframe src="https://www.youtube.com/embed/VypfpkTjM04" title="Reykjavík Marathon hype video" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      <div class="tile" data-t="motion" data-cover="YXGnHZ9PFl4" data-yt="YXGnHZ9PFl4" role="button" tabindex="0">
+        <div class="cap"><h3>Running Dry</h3><span>Motion Design</span></div>
+        <div class="ov">
+          <p>Self-initiated concept video exploring the growing reality of water scarcity through kinetic typography.</p>
+          <p class="time">Production time: 3 working days</p>
+          <span class="go">Click to play ▶</span>
         </div>
-        <div class="meta">
-          <h3>Reykjavík Marathon Hype Video</h3>
-          <p>A fictional promotional hype video for a conceptual Reykjavík marathon, built to drive excitement and sign-ups.</p>
-          <p><strong>Role:</strong> Concept Development · Motion Design · Video Editing · Brand Identity</p>
+      </div>
+
+      <div class="tile" data-t="motion edit" data-cover="DshuTSsHz3Y" data-yt="DshuTSsHz3Y" role="button" tabindex="0">
+        <div class="cap"><h3>MiX Telematics Solutions</h3><span>Motion Design · Video Editing</span></div>
+        <div class="ov">
+          <p>Text-driven video for MiX Telematics Solutions, using animation and typography to communicate key messaging.</p>
+          <p class="time">Production time: 3 working days</p>
+          <span class="go">Click to play ▶</span>
+        </div>
+      </div>
+
+      <div class="tile tall" data-t="web" style="background-image:url(images/web-design-2.png)" data-image="images/web-design-2.png" role="button" tabindex="0">
+        <div class="cap"><h3>Auto Ross Body Works</h3><span>Web Design</span></div>
+        <div class="ov">
+          <p>Concept redesign of a single landing page for Auto Ross, a Cape Town panel beater shop. Not a live site.</p>
+          <p class="time">Production time: 1 working day</p>
+          <span class="go">Click to view ▶</span>
+        </div>
+      </div>
+
+      <div class="tile" data-t="motion" data-cover="lZkaIKeRqYs" data-yt="lZkaIKeRqYs" role="button" tabindex="0">
+        <div class="cap"><h3>Driver Introduction to Vision AI</h3><span>Motion Design</span></div>
+        <div class="ov">
+          <p>2D animated explainer for Powerfleet, introducing drivers to its telematics and easing privacy concerns.</p>
+          <p class="time">Production time: 4 working days</p>
+          <span class="go">Click to play ▶</span>
+        </div>
+      </div>
+
+      <div class="tile" data-t="motion" data-cover="n2GFb_-NT04" data-yt="n2GFb_-NT04" role="button" tabindex="0">
+        <div class="cap"><h3>Power Tips</h3><span>Motion Design</span></div>
+        <div class="ov">
+          <p>One of 12 explainer videos for Powerfleet, helping customers navigate its portal website.</p>
+          <p class="time">Production time: 3 working days</p>
+          <span class="go">Click to play ▶</span>
+        </div>
+      </div>
+
+      <div class="tile wide" data-t="edit" data-cover="fYNKTCAj-hg" data-yt="fYNKTCAj-hg" role="button" tabindex="0">
+        <div class="cap"><h3>Powerfleet Testimonial</h3><span>Video Editing</span></div>
+        <div class="ov">
+          <p>Part of a five-video testimonial series for Powerfleet. Key challenge: cleaning up audio where background saxophone music competed with the footage.</p>
+          <p class="time">Production time: 1 working day</p>
+          <span class="go">Click to play ▶</span>
+        </div>
+      </div>
+
+      <div class="tile tall" data-t="web" style="background-image:url(images/web-design-3.png)" data-image="images/web-design-3.png" role="button" tabindex="0">
+        <div class="cap"><h3>Powerfleet</h3><span>Web Design</span></div>
+        <div class="ov">
+          <p>Team redesign of the MiX Telematics website under the Powerfleet brand, updating its look and experience to reflect the company's new identity.</p>
+          <p class="time">Production time: 2 working days</p>
+          <span class="go">Click to view ▶</span>
         </div>
       </div>
 
     </div>
   </section>
 
-  <!-- ===== CONTACT ===== -->
-  <section id="contact">
-    <h2>Let's Work Together</h2>
-    <a class="mail" href="mailto:nicole.potgieter101@gmail.com">nicole.potgieter101@gmail.com</a>
-    <p>Cape Town, South Africa</p>
+  <!-- ===== SKILLS & BACKGROUND ===== -->
+  <section id="about">
+    <h2>Skills &amp; Background</h2>
+    <div class="about-grid">
+
+      <div>
+        <h3 class="sub">Fluent in</h3>
+        <div class="skill-group">
+          <h4>Motion &amp; video</h4>
+          <ul class="chips"><li>After Effects</li><li>Premiere Pro</li><li>Media Encoder</li><li>Audition</li></ul>
+        </div>
+        <div class="skill-group">
+          <h4>Design</h4>
+          <ul class="chips"><li>Photoshop</li><li>Illustrator</li><li>InDesign</li><li>Figma</li><li>Canva</li><li>Experience Design</li></ul>
+        </div>
+        <div class="skill-group">
+          <h4>Other</h4>
+          <ul class="chips"><li>Microsoft Office</li></ul>
+        </div>
+
+        <h3 class="sub">Education</h3>
+        <p class="edu"><strong>Diploma in Multimedia Design</strong><br>Tshwane University of Technology · 2015 – 2017</p>
+
+        <a class="btn" href="Nicole_Potgieter_CV.pdf" download>Download CV (PDF)</a>
+      </div>
+
+      <div>
+        <h3 class="sub">Experience</h3>
+        <ol class="timeline">
+          <li>
+            <h4>Powerfleet</h4>
+            <p class="when">Motion Graphics &amp; Graphic Designer · Dec 2022 – Now</p>
+            <p>Motion graphics and video for marketing, social media and internal e-learning, plus event promotion, branding and website design.</p>
+          </li>
+          <li>
+            <h4>Laragh Courseware</h4>
+            <p class="when">Video Editor &amp; Motion Graphics Designer · Jan 2018 – Dec 2022</p>
+            <p>Cut and animated e-learning content, with storyboards, icons, illustrations and animated sequences through to final delivery.</p>
+          </li>
+          <li>
+            <h4>Bageldog Studios</h4>
+            <p class="when">Motion Graphics Designer · Jul 2017 – Dec 2022 (freelance)</p>
+            <p>Edited and delivered video and motion content across a range of client briefs.</p>
+          </li>
+          <li>
+            <h4>Sledgehammer Studios</h4>
+            <p class="when">Video Editor Intern · Jul 2017 – Aug 2017</p>
+            <p>Assisted on video production and post-production.</p>
+          </li>
+        </ol>
+      </div>
+
+    </div>
   </section>
 
-  <footer>© 2026 Nicole Potgieter</footer>
 </main>
 
-<!-- ===== VIDEO POPUP ===== -->
-<div class="lightbox" id="lightbox">
-  <div class="lightbox-inner">
-    <button class="lightbox-close" id="lightboxClose" aria-label="Close video">✕</button>
-    <div id="lightboxPlayer"></div>
+<!-- ===== CONTACT (full width) ===== -->
+<section id="contact">
+  <div class="contact-inner">
+    <div class="contact-photo">
+      <img src="images/nicole.jpg" alt="Nicole Potgieter" width="260" height="260" loading="lazy">
+    </div>
+
+    <div class="contact-info">
+      <h2><span>Let's work</span> <b>together</b></h2>
+      <p class="open">Open to new projects and collaborations.</p>
+      <a class="mail" href="mailto:nicole.potgieter101@gmail.com">nicole.potgieter101@gmail.com</a>
+      <p class="loc">
+        <svg width="14" height="18" viewBox="0 0 14 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17s6-5.2 6-10A6 6 0 0 0 1 7c0 4.8 6 10 6 10Z"/><circle cx="7" cy="7" r="2.2"/></svg>
+        Cape Town, South Africa
+      </p>
+      <div class="contact-actions">
+        <a class="btn" href="mailto:nicole.potgieter101@gmail.com">Say hello</a>
+        <a class="pill-link" href="https://www.linkedin.com/in/nicole-potgieter-3558b2139" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+
+    <nav class="contact-links" aria-label="Quick links">
+      <h3>Explore</h3>
+      <a href="#work">Selected Work</a>
+      <a href="#about">Skills &amp; Background</a>
+      <a href="Nicole_Potgieter_CV.pdf" download>Download CV</a>
+    </nav>
+
+    <div class="contact-foot">
+      <span>© 2026 Nicole Potgieter</span>
+      <a class="top-link" href="#top">Back to top
+        <svg width="12" height="14" viewBox="0 0 12 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 13V2M1.5 6 6 1.5 10.5 6"/></svg>
+      </a>
+    </div>
   </div>
+</section>
+
+
+<!-- ===== POPUP ===== -->
+<div class="lightbox" id="lightbox">
+  <button class="x" id="lbClose" aria-label="Close">✕</button>
+  <div class="lb" id="lb"></div>
 </div>
 
+<!-- Reykjavík full project (opens in the popup) -->
+<template id="case-rvk">
+  <h3>Reykjavík Marathon | Brand, Video &amp; Website</h3>
+  <p>A full concept project for a fictional Reykjavík marathon, from brand identity to hype video to landing website.</p>
+  <h4>Hype video · Production time: 1 working day</h4>
+  <div class="cv"><iframe src="https://www.youtube.com/embed/VypfpkTjM04" title="Reykjavík Marathon hype video" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+  <h4>Website · Production time: 1 working day</h4>
+  <img src="images/web-design-1.png" alt="Reykjavík marathon website design">
+  <h4>Branding · Production time: X working days</h4>
+  <img src="images/reykjavik-brand.png" alt="Reykjavík marathon brand identity">
+</template>
+
 <script>
-  /* Pause the banner video for visitors who prefer reduced motion */
+  var $ = function (s) { return document.querySelectorAll(s); };
+  var lightbox = document.getElementById("lightbox"), lb = document.getElementById("lb");
+  var links = document.getElementById("links"), menu = document.getElementById("menu");
+  var topbar = document.getElementById("top");
+
+  /* Pause the intro video for reduced-motion visitors */
   if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
     var v = document.getElementById("bgv"); v.removeAttribute("autoplay"); v.pause();
   }
 
-  /* Lightbox popup (showreel video) */
-  var lightbox = document.getElementById("lightbox");
-  var player = document.getElementById("lightboxPlayer");
+  /* Nav: soft fade appears once the page is scrolled */
+  function onScroll() { topbar.classList.toggle("scrolled", window.scrollY > 40); }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
 
-  document.querySelectorAll("[data-video]").forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      var id = btn.dataset.video;
-      player.innerHTML = '<iframe src="https://www.youtube.com/embed/' + id + '?autoplay=1&rel=0" title="Video" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>';
-      lightbox.classList.add("open");
-    });
+  /* Mobile menu */
+  menu.addEventListener("click", function () {
+    var open = links.classList.toggle("open");
+    menu.setAttribute("aria-expanded", open);
+  });
+  $(".cta, a.nl").forEach(function (a) {
+    a.addEventListener("click", function () { links.classList.remove("open"); });
   });
 
-  document.getElementById("lightboxClose").addEventListener("click", closeLightbox);
-  lightbox.addEventListener("click", function (e) { if (e.target === lightbox) closeLightbox(); });
-  function closeLightbox() { lightbox.classList.remove("open"); player.innerHTML = ""; }
+    /* Nav name and Back to top: smooth scroll to the top */
+  $(".brand, .top-link").forEach(function (el) { el.addEventListener("click", function (e) {
+    e.preventDefault();
+    links.classList.remove("open");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }); });
+
+  /* Cover images from YouTube */
+  $(".tile[data-cover]").forEach(function (t) {
+    t.style.backgroundImage = "url(https://i.ytimg.com/vi/" + t.dataset.cover + "/maxresdefault.jpg)";
+  });
+
+  /* Nav tabs: filter the grid and scroll to it */
+  function setFilter(f) {
+    $("[data-f]").forEach(function (b) { b.classList.toggle("on", b.dataset.f === f); });
+    $(".tile").forEach(function (t) {
+      t.classList.toggle("hide", f !== "all" && t.dataset.t.split(" ").indexOf(f) < 0);
+    });
+  }
+  $("[data-f]").forEach(function (b) {
+    b.addEventListener("click", function () { setFilter(b.dataset.f); });
+  });
+  document.getElementById("navWork").addEventListener("click", function () { setFilter("all"); });
+
+  /* Popup */
+  function openLb(mode, html) { lb.className = "lb " + mode; lb.innerHTML = html; lightbox.classList.add("open"); }
+  function yt(id) {
+    return '<iframe src="https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&playsinline=1" title="Video" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>' +
+           '<a class="yt-fallback" href="https://www.youtube.com/watch?v=' + id + '" target="_blank" rel="noopener">Video not playing? Watch on YouTube ↗</a>';
+  }
+  function closeLb() { lightbox.classList.remove("open"); lb.innerHTML = ""; }
+
+  $(".tile").forEach(function (t) {
+    t.addEventListener("click", function () {
+      if (t.dataset.yt) openLb("", yt(t.dataset.yt));
+      else if (t.dataset.image) openLb("img-mode", '<img src="' + t.dataset.image + '" alt="">');
+      else if (t.dataset.case) openLb("case-mode", document.getElementById(t.dataset.case).innerHTML);
+    });
+    t.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); t.click(); }
+    });
+  });
+  $("[data-video]").forEach(function (b) {
+    b.addEventListener("click", function () { openLb("", yt(b.dataset.video)); });
+  });
+  document.getElementById("lbClose").addEventListener("click", closeLb);
+  lightbox.addEventListener("click", function (e) { if (e.target === lightbox) closeLb(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeLb(); });
+
+  /* Fit the job title to exactly the width of "POTGIETER" */
+  var nameBlock = document.querySelector(".name-block");
+  var roleLine = document.querySelector(".name-block .role");
+  function fitRole() {
+    if (!nameBlock || !roleLine) return;
+    roleLine.style.fontSize = "";
+    if (window.innerWidth <= 860) return;
+    var target = nameBlock.getBoundingClientRect().width;
+    roleLine.style.contain = "none";
+    roleLine.style.display = "inline-block";
+    roleLine.style.fontSize = "20px";
+    var spacing = parseFloat(getComputedStyle(roleLine).letterSpacing) || 0;
+    var measured = roleLine.getBoundingClientRect().width - spacing;
+    roleLine.style.contain = "";
+    roleLine.style.display = "";
+    roleLine.style.fontSize = (20 * target / measured) + "px";
+  }
+  fitRole();
+  window.addEventListener("resize", fitRole);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitRole);
 </script>
 </body>
 </html>
