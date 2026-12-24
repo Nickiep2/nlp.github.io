@@ -59,7 +59,7 @@ h2 { font-size: 15px; font-weight: 400; letter-spacing: .2em; text-transform: up
 .intro-card .chips li { background: transparent; border-color: var(--green); color: var(--green); font-weight: 400; }
 
 /* "See my work" + a brighter arrow that stays visible longer */
-.link { display: inline-flex; align-items: center; gap: 6px; color: #fff; text-decoration: none; letter-spacing: .06em; border-bottom: 2px solid var(--green); padding-bottom: 2px; }
+.link { display: inline-flex; align-items: center; gap: 6px; color: #fff; text-decoration: none; letter-spacing: .06em; padding-bottom: 2px; }
 .link svg { flex: none; color: var(--green); animation: arrow-drop 1.8s ease-in-out infinite; }
 @keyframes arrow-drop {
   0%   { transform: translateY(-4px); opacity: 0; }
