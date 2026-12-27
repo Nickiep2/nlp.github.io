@@ -112,7 +112,7 @@ h2 { font-size: 15px; font-weight: 400; letter-spacing: .2em; text-transform: up
   .intro-card h1 { font-size: calc(var(--nm) * 1.14); white-space: nowrap; }
   .intro-card h1 b { margin-right: -.12em; }
   .name-block .role { margin-top: calc(var(--nm) * .22); contain: inline-size; white-space: nowrap; letter-spacing: .14em; font-size: calc(var(--nm) * .29); }  /* exact size set by the script in index.html */
-  .name-block::after { width: calc(var(--nm) * 1.2); margin-top: calc(var(--nm) * .3); }
+  .name-block::after { width: calc(var(--nm) * 1.8); margin-top: calc(var(--nm) * .2); }
   .lead { contain: inline-size; font-size: max(12px, calc(var(--nm) * .26)); }
   .about { contain: inline-size; font-size: max(11.5px, calc(var(--nm) * .24)); }
   .intro-actions { margin-top: calc(var(--sp) * .8); }
